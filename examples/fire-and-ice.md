@@ -10,10 +10,10 @@ COMPOSITION: the message is that two opposites touch. Camera on the pool-floor t
 OPTICS
 Ground and wall-run shots at 100° to 107°. Tower shot crash-zooms from 84° to 47°. Inside the steam: 63° with almost zero depth.
 CAMERA LIFE
-The camera is a living operator inside the fight: handheld shake in every shot, a hard jolt of the frame on every impact, whip pans that overshoot and snap back, crash zooms on reactions, late focus pulls, the lens getting splashed, dusted and knocked sideways. It runs, falls and flies with the fighters. Impact frames are the one moment it holds perfectly still.
+The camera is a living operator inside the fight: a light handheld sway in every shot, a hard jolt of the frame on the first contact and the final collision, whip pans that overshoot and snap back, crash zooms on reactions, late focus pulls, the lens getting splashed, dusted and knocked sideways. It runs, falls and flies with the fighters. Impact frames are the one moment it holds perfectly still.
 SHOTS
 0:00–0:02 Camera on the pool-floor tiles, handheld. A burning fist and a frost-white shin collide a hand-width from the lens and a white blast of steam swallows the frame.
-0:02–0:06 Camera bursts out of the steam and circles them, shaking. KAGA throws a three-punch combination that leaves orange arcs hanging in the air; SHIMO turns each punch aside with a shin or a knee, and each block leaves a plate of ice that shatters.
+0:02–0:06 Camera bursts out of the steam and circles them, handheld. KAGA throws a three-punch combination that leaves orange arcs hanging in the air; SHIMO turns each punch aside with a shin or a knee, and each block leaves a plate of ice that shatters.
 0:06–0:10 Camera races low beside SHIMO. She skates on a ribbon of ice that she lays with every step, up the wall of the basin and along it, while fire blasts burst the tiles behind her heels and shards rattle against the lens.
 0:10–0:13 Camera on the diving tower looking down, crash zoom. She leaps off the wall into a downward heel strike, a 3 m blade of ice growing from her heel; KAGA crosses his forearms and the flames flare.
 0:13–0:16 Camera static at basin level. Three impact frames: blue screen with black silhouettes, orange screen with black silhouettes, white negative. The ice blade bursts into a thousand shards that flash into steam.

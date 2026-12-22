@@ -30,8 +30,8 @@ Prompts can give a lens in millimeters or as an angle of view. The angles below 
 
 ## Camera life
 
-- Handheld shake in every shot.
-- A hard jolt of the frame on every impact.
+- Light handheld sway in every fight shot.
+- A hard jolt of the frame on a decisive hit.
 - Whip pans that overshoot and snap back.
 - A crash zoom on a reaction.
 - A late focus pull, pulled by hand, with a brief soft moment before it settles.
@@ -40,7 +40,7 @@ Prompts can give a lens in millimeters or as an angle of view. The angles below 
 - A slight overshoot and correction when the subject stops, and natural inertia in every move.
 - The camera holds perfectly still only on impact frames and in the silence.
 
-Name the failures to keep out of a handheld shot, such as "no mechanical sliding".
+Name the failures to keep out of a handheld shot, such as "no mechanical sliding". Leave the sway and that phrase out of a slow pan across faces.
 
 ## Impact frames
 
@@ -73,6 +73,15 @@ Give the count and the order, such as "Three impact frames: blue screen with bla
 
 You can mix them: "Animated on twos at 12 drawings per second, with the final hit on ones."
 
+## Body mechanics
+
+Name the parts of a movement. "Walks in, unhurried" came back as a tiny drifting figure.
+
+- Walk: "six full steady strides, heel, sole, push off, knees bending, shoulders rolling".
+- Strike: the planted foot, the hip turn, the contact, and the recovery. "The fist barely moves while he coils, then crosses the distance in one burst."
+- Near miss: "the blade cuts a few strands of hair", "the block holds but his knee buckles".
+- Exchange: "every defence is the start of the next attack, both fighters move the whole time".
+
 ## Composition
 
 - The subject sits on a third, and the action line runs on a diagonal.
@@ -86,6 +95,8 @@ You can mix them: "Animated on twos at 12 drawings per second, with the final hi
 VidGuy tested this line for a TV anime look:
 
 `2D hand-drawn TV anime, clean ink line art, flat cel shading with hard two-tone shadows, painted backgrounds, limited animation feel, no 3D render, no photoreal textures.`
+
+If drafts come back nearly still, replace "limited animation feel" with "full animation, something moves in every frame".
 
 For a fight style, see STYLE in `examples/fire-and-ice.md`. For a limited-palette ink style, see STYLE in `examples/rain-duel.md`.
 

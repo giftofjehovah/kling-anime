@@ -8,6 +8,7 @@ import re
 import sys
 
 SECTIONS = (
+	("START FRAME RULE", False),
 	("SCENE CONTEXT", True),
 	("CHARACTERS", True),
 	("LOCATION MAP", True),
@@ -24,6 +25,7 @@ SECTIONS = (
 	("LEAVE OUT", False),
 )
 MIN_SECONDS, MAX_SECONDS = 3, 45
+SHEET_SECONDS = 2  # extra clip length that a reference sheet uses up before the film starts
 MAX_TOKENS = 16_000
 
 TIME = r"(\d+:\d{2}(?:\.\d+)?|\d+(?:\.\d+)?)"
@@ -74,10 +76,12 @@ def lint(text):
 	context = " ".join(body.get("SCENE CONTEXT", []))
 	match = DURATION.search(context)
 	duration = float(match.group(1)) if match else None
+	longest = MAX_SECONDS - SHEET_SECONDS if "START FRAME RULE" in body else MAX_SECONDS
 	if duration is None:
 		errors.append("SCENE CONTEXT does not state the length as 'N-second'")
-	elif not MIN_SECONDS <= duration <= MAX_SECONDS:
-		errors.append(f"{duration:g} s is outside Kling's {MIN_SECONDS} to {MAX_SECONDS} s range")
+	elif not MIN_SECONDS <= duration <= longest:
+		sheet = " with a reference sheet" if longest < MAX_SECONDS else ""
+		errors.append(f"{duration:g} s is outside Kling's {MIN_SECONDS} to {longest} s range{sheet}")
 
 	shot_lines = body.get("SHOTS", [])
 	shots = [(seconds(m[1]), seconds(m[2])) for line in shot_lines if (m := SHOT_RANGE.match(line))]
